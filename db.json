@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": 1780128705519,
+      "name": "Shruti",
+      "email": "Shruti12@gmail.com",
+      "password": "$2b$10$wjnSVSja2MYlv5dVe8XQbe6PiwiLIcNKSUleEHf06zAH3nhjJHo/u",
+      "role": "admin"
+    },
+    {
+      "id": 1780212404117,
+      "name": "sanket",
+      "email": "Shruti12@gmail.com",
+      "password": "$2b$10$LUN2m07pxAKjgffkVmaSIeDQ5HYd91QSF3VPYRbHf/LDlM2rO7joG",
+      "role": "user"
+    }
+  ],
+  "stocks": [
+    {
+      "id": 1780128748803,
+      "product": "laptop",
+      "quantity": "1",
+      "price": "60000"
+    },
+    {
+      "id": 1780212436246,
+      "product": "television",
+      "quantity": "3",
+      "price": "40000"
+    }
+  ]
+}

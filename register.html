@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Register</h1>
+
+    <form id="registerForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Name"
+            required>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email"
+            required>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required>
+
+        <select id="role">
+
+            <option value="user">
+                User
+            </option>
+
+            <option value="admin">
+                Admin
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+    <a href="login.html">
+        Already Have Account?
+    </a>
+
+</div>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>

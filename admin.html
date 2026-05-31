@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Admin Dashboard</h1>
+
+        <form id="stockForm">
+
+            <input type="hidden"
+                   id="stockId">
+
+            <input type="text"
+                   id="product"
+                   placeholder="Enter Product Name"
+                   required>
+
+            <input type="number"
+                   id="quantity"
+                   placeholder="Enter Quantity"
+                   required>
+
+            <input type="number"
+                   id="price"
+                   placeholder="Enter Price"
+                   required>
+
+            <button type="submit">
+                Save Stock
+            </button>
+
+        </form>
+
+        <h2>Stock List</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="stockTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>
